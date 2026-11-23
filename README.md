@@ -177,9 +177,9 @@
 ### 📕 My recently published personal blog
 
 <!-- BLOG-POST-LIST:START -->
-- [LTO 把调试信息吃掉了：Emscripten WASM 的 Source Map 断裂与修复](https://www.mobaijun.com/posts/1679689298)
-- [Vault 动态密钥过期失效，不是因为到期了](https://www.mobaijun.com/posts/527326878)
-- [【Linux系列】U盘格式化报 target is busy 排查记录](https://www.mobaijun.com/posts/4208935173)
+- [手动展开循环时，移动设备 GPU 为什么会掉帧](https://www.mobaijun.com/posts/4009153162)
+- [分片再平衡与快照恢复，在 ES 扩容时怎么选](https://www.mobaijun.com/posts/3123562941)
+- [CRDT 的无冲突承诺，其实藏了一个性能代价](https://www.mobaijun.com/posts/3389788576)
 <!-- BLOG-POST-LIST:END -->
 
 ---
