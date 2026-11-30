@@ -177,9 +177,9 @@
 ### 📕 My recently published personal blog
 
 <!-- BLOG-POST-LIST:START -->
-- [手动展开循环时，移动设备 GPU 为什么会掉帧](https://www.mobaijun.com/posts/4009153162)
-- [分片再平衡与快照恢复，在 ES 扩容时怎么选](https://www.mobaijun.com/posts/3123562941)
-- [CRDT 的无冲突承诺，其实藏了一个性能代价](https://www.mobaijun.com/posts/3389788576)
+- [拿到 acks=1 的成功回包，不等于这条消息熬得过 leader 的故障转移](https://www.mobaijun.com/posts/3808036689)
+- [分片上传里，断点续传的状态该放在客户端](https://www.mobaijun.com/posts/2262862685)
+- [流量最忙时，大批方法同时跨阈值，JIT 编译反而拉高 P99](https://www.mobaijun.com/posts/3730695834)
 <!-- BLOG-POST-LIST:END -->
 
 ---
