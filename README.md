@@ -177,9 +177,9 @@
 ### 📕 My recently published personal blog
 
 <!-- BLOG-POST-LIST:START -->
-- [拿到 acks=1 的成功回包，不等于这条消息熬得过 leader 的故障转移](https://www.mobaijun.com/posts/3808036689)
-- [分片上传里，断点续传的状态该放在客户端](https://www.mobaijun.com/posts/2262862685)
-- [流量最忙时，大批方法同时跨阈值，JIT 编译反而拉高 P99](https://www.mobaijun.com/posts/3730695834)
+- [心跳断了 30 秒，实例被摘了，但 LB 还在往那打](https://www.mobaijun.com/posts/2048341988)
+- [free&lpar;&rpar; 只还给 malloc 的 free list，不还给内核：DirectBuffer 场景下 RSS 只涨不跌的真正断点](https://www.mobaijun.com/posts/3332494369)
+- [普通 VACUUM 删掉的是索引条目，B-tree 的空洞它填不回去](https://www.mobaijun.com/posts/2340562999)
 <!-- BLOG-POST-LIST:END -->
 
 ---
