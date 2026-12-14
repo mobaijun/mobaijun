@@ -177,9 +177,9 @@
 ### 📕 My recently published personal blog
 
 <!-- BLOG-POST-LIST:START -->
-- [心跳断了 30 秒，实例被摘了，但 LB 还在往那打](https://www.mobaijun.com/posts/2048341988)
-- [free&lpar;&rpar; 只还给 malloc 的 free list，不还给内核：DirectBuffer 场景下 RSS 只涨不跌的真正断点](https://www.mobaijun.com/posts/3332494369)
-- [普通 VACUUM 删掉的是索引条目，B-tree 的空洞它填不回去](https://www.mobaijun.com/posts/2340562999)
+- [虚拟线程卡死在 ForkJoinPool 并行度](https://www.mobaijun.com/posts/3894320629)
+- [挂载卷让基础层缓存失效了](https://www.mobaijun.com/posts/4067398273)
+- [Redis ZSet 大范围查询引发百万元素内存碎片](https://www.mobaijun.com/posts/3360314283)
 <!-- BLOG-POST-LIST:END -->
 
 ---
