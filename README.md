@@ -177,9 +177,9 @@
 ### 📕 My recently published personal blog
 
 <!-- BLOG-POST-LIST:START -->
-- [虚拟线程卡死在 ForkJoinPool 并行度](https://www.mobaijun.com/posts/3894320629)
-- [挂载卷让基础层缓存失效了](https://www.mobaijun.com/posts/4067398273)
-- [Redis ZSet 大范围查询引发百万元素内存碎片](https://www.mobaijun.com/posts/3360314283)
+- [PgBouncer 事务模式下临时表的生命周期陷阱](https://www.mobaijun.com/posts/3392113178)
+- [分布式自增主键生成器选型边界](https://www.mobaijun.com/posts/592295962)
+- [Vite public路径404与指纹缺失排查思路](https://www.mobaijun.com/posts/3682679705)
 <!-- BLOG-POST-LIST:END -->
 
 ---
