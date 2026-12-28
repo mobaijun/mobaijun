@@ -177,9 +177,9 @@
 ### 📕 My recently published personal blog
 
 <!-- BLOG-POST-LIST:START -->
-- [PgBouncer 事务模式下临时表的生命周期陷阱](https://www.mobaijun.com/posts/3392113178)
-- [分布式自增主键生成器选型边界](https://www.mobaijun.com/posts/592295962)
-- [Vite public路径404与指纹缺失排查思路](https://www.mobaijun.com/posts/3682679705)
+- [调大Executor内存不如调小分区](https://www.mobaijun.com/posts/3412972921)
+- [Go channel 分层设计里的死锁陷阱与修复](https://www.mobaijun.com/posts/3742412078)
+- [别让你的API响应体变成固定填空](https://www.mobaijun.com/posts/406772345)
 <!-- BLOG-POST-LIST:END -->
 
 ---
